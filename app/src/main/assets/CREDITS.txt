@@ -1,0 +1,5 @@
+Salamander Grand Piano by Alexander Holm
+https://github.com/Tonejs/audio/tree/master/salamander
+Licensed under Creative Commons Attribution 3.0 Unported
+https://creativecommons.org/licenses/by/3.0/
+24 stereo notes (C1 to A6). The recordings have been resampled, trimmed, level-matched and faded for Bitey. Further processing is applied by the instrument during playback. See Salamander-original.txt for the source notes.

@@ -1,0 +1,12 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.cxx/
+.kotlin/
+__pycache__/
+keystore.properties
+*.p12
+*.jks
+screenshots/
