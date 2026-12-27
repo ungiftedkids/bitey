@@ -10,7 +10,8 @@ Chords, drums and a sampler for an Android phone. Warm, mellow, lo-fi, and few b
 - **Song**: bounce a loop, change it, bounce again. The parts stand in a row and you can move them
 - Out as a WAV of the song or the loop, or the loop as MIDI
 
-Android 8 or newer. No account, no ads, no internet permission. The app is on [fresh's playground](https://ungiftedkids.github.io/#bitey).
+Android 8 or newer. No account, no ads, no internet permission. **[Get the app, watch the film](https://ungiftedkids.github.io/#bitey)** ·
+**[Manual](docs/MANUAL.md)** · **[All of the playground](https://ungiftedkids.github.io/)**
 
 <img src="docs/drums.png" width="400" alt="Drums: eight pads and their steps"> <img src="docs/song.png" width="400" alt="Song: three parts in a row and the loop after them">
 
