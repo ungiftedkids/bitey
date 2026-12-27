@@ -18,7 +18,7 @@ All audio; everything else works without.
 2. On **1 Keys** press the keys, or slide from one to the next. All seven belong to one key, so nothing you press is wrong. Pull the stick
    and the chord changes for as long as you hold it.
 3. Tap the pink knob and choose another sound.
-4. On **3 Bitey** press Load, then Marmalade. Eight faces come up: tap them.
+4. On **3 Bitey** tap the eight faces. Marmalade, a loop of its own, is there from the start.
 
 The ? key says the same about the screen you are on.
 
@@ -75,17 +75,15 @@ stays where you leave it; a tap on the waveform opens it.
 
 ![Bitey: the sound with its eight cuts, the faces and the steps](sampler.png "3 Bitey")
 
-## One loop, from the first screen
+## One loop, from an empty pattern
 
-The [film](https://ungiftedkids.github.io/#bitey) makes Midnight Snack from what is there when you open Bitey for the first time:
+The [film](https://ungiftedkids.github.io/#bitey) makes Midnight Snack in under a minute, a layer at a time:
 
-1. **Keys.** Tempo: 120. Sound: Dub Stab. Playing: Pulse. Effect: Delay 30%.
-2. **Chords.** A is Am9 already. B, 7 on the ring, Dm: D7. C, 9, F: Fmaj9. D, 7, Em: E7. Press Play.
-3. **Drums.** Rhythm, House.
-4. **Bitey.** Load, Marmalade, Clear. Page A: face 5 on step 3, 4 on 6, 3 on 9 and 14, 7 on 11. Then + on page B, which starts as a copy:
-   face 3 on step 3, 7 on 6, 8 on 9.
-5. **Master.** Pump 60, Keys 60, Bitey 45.
-6. **The filter.** Play, pull the waveform to the left, then slowly back.
+1. **Start.** 4 Song, New part: every step is empty. Tempo: 120.
+2. **Beat.** 2 Drums, Rhythm, House. Press Play to hear it, then stop.
+3. **Chords.** 1 Keys. The pink knob: Dub Stab. The yellow knob: Pulse. A is Am9 already. B, 7 on the ring, Dm: D7. C, 9, F: Fmaj9. D, 7,
+   Em: E7. Then Pattern, Presets, Four chords: one bar for each. Play, then stop.
+4. **Hook.** 3 Bitey. Tap a face, then its step: face 5 on step 3, 4 on 6, 3 on 9, 7 on 11, 3 on 14. Play.
 
 ## Songs
 
