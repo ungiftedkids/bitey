@@ -972,17 +972,16 @@ final class Browser {
         s.set((p.W - width) / 2.0f, 14.0f, (p.W + width) / 2.0f, 450.0f);
         p.box(s.left - 2.0f, s.top - 2.0f, s.right + 2.0f, s.bottom + 5.0f, 20.0f, Panel.LINE);
         p.box(s.left, s.top, s.right, s.bottom, 19.0f, Panel.FROST);
-        p.box(s.left + 3.0f, s.top + 3.0f, s.right - 3.0f, s.top + 62.0f, 16.0f, CLAY);
-        p.line(s.left + 17.0f, s.top + 61.0f, s.right - 17.0f, s.top + 61.0f, 1.3f, 0xFFB5A6BF);
-        float x = s.left + 24.0f;
-        float titleY = s.top + 37.0f;
+        p.header(s);
+        float x = s.left + 19.0f;
+        float titleY = s.top + 33.0f;
         p.left("Choose a sound", x, titleY, 25.0f, Panel.INK, p.heavy, 260.0f);
         float after = x + Math.min(260.0f, p.measure("Choose a sound", 25.0f, p.heavy)) + 14.0f;
         String forWhom = this.target == 8 ? "for Bitey" : "for Pad " + (this.target + 1) + " · " + Beat.LABEL[this.target];
         p.left(forWhom, after, titleY + 1.0f, 18.0f, Panel.DIM, p.bold, s.right - 70.0f - after);
         this.close.set(s.right - 60.0f, s.top, s.right, s.top + 68.0f);
-        p.disk(s.right - 35.0f, titleY - 1.0f, 19.0f, Panel.PINK);
-        p.text("×", s.right - 35.0f, titleY - 2.0f, 29.0f, Panel.INK, p.heavy, 28.0f);
+        p.disk(s.right - 37.0f, titleY, 19.0f, Panel.PINK);
+        p.text("×", s.right - 37.0f, titleY - 1.0f, 29.0f, Panel.INK, p.heavy, 28.0f);
 
         // places
         float px0 = s.left + 18.0f;

@@ -785,12 +785,12 @@ final class Panel extends Pen {
         }
     }
 
-    /** The Sound menu: four families in four columns, each name over the left edge of its keys. */
+    /** The Sound menu: four families in four columns, each name over the middle of its keys. */
     void sounds(float x, float top, float width) {
         float cellW = (this.surface.width() - 39.0f) / 4.0f;
         for (int f = 0; f < 4; f++) {
             float cx = this.surface.left + 23.0f + f * cellW;
-            left(Music.FAMILY[f], cx + 1.0f, top + 4.0f, 12.0f, DIM, this.heavy, cellW - 12.0f);
+            text(Music.FAMILY[f], cx + (cellW - 8.0f) / 2.0f, top + 5.5f, 12.0f, DIM, this.heavy, cellW - 12.0f);
             for (int k = Music.FAMILY_START[f]; k < Music.FAMILY_START[f + 1]; k++) {
                 int row = k - Music.FAMILY_START[f];
                 float y = top + 20.0f + row * 50.0f;
@@ -841,6 +841,13 @@ final class Panel extends Pen {
         text(shown, x1 - 28.0f, y, 14.0f, INK, this.bold, 60.0f);
     }
 
+    /** The band a dialog's title stands in: as wide as the dialog, straight below. */
+    void header(RectF s) {
+        box(s.left + 3.0f, s.top + 3.0f, s.right - 3.0f, s.top + 62.0f, 16.0f, 0xFFE4DCEF);
+        box(s.left + 3.0f, s.top + 32.0f, s.right - 3.0f, s.top + 62.0f, 0.0f, 0xFFE4DCEF);
+        box(s.left + 3.0f, s.top + 61.0f, s.right - 3.0f, s.top + 62.3f, 0.0f, 0xFFB5A6BF);
+    }
+
     void dialog() {
         if (this.menu == Browser.MENU) {
             this.browser.draw();
@@ -856,15 +863,15 @@ final class Panel extends Pen {
         }
         this.surface.set((this.W - width) / 2.0f, 232.0f - halfH, (this.W + width) / 2.0f, halfH + 232.0f);
         float x = this.surface.left + 24.0f;
-        float titleY = this.surface.top + 37.0f;
+        float titleY = this.surface.top + 33.0f;
         box(this.surface.left - 2.0f, this.surface.top - 2.0f, this.surface.right + 2.0f, 5.0f + this.surface.bottom, 20.0f, LINE);
         box(this.surface.left, this.surface.top, this.surface.right, this.surface.bottom, 19.0f, FROST);
-        box(this.surface.left + 3.0f, this.surface.top + 3.0f, this.surface.right - 3.0f, this.surface.top + 62.0f, 16.0f, 0xFFE4DCEF);
-        line(this.surface.left + 17.0f, this.surface.top + 61.0f, this.surface.right - 17.0f, this.surface.top + 61.0f, 1.3f, 0xFFB5A6BF);
+        header(this.surface);
         left(this.menu == 14 ? "Part " + SongPanel.letter(this.deck.chosen) : TITLE[this.menu], x, titleY, 25.0f, INK, this.heavy, width - 120.0f);
-        disk(this.surface.right - 35.0f, titleY - 1.0f, 19.0f, PINK);
-        text("×", this.surface.right - 35.0f, titleY - 2.0f, 29.0f, INK, this.heavy, 28.0f);
-        float top = titleY + 34.0f;
+        // the × ends where the keys below it end
+        disk(this.surface.right - 43.0f, titleY, 19.0f, PINK);
+        text("×", this.surface.right - 43.0f, titleY - 1.0f, 29.0f, INK, this.heavy, 28.0f);
+        float top = this.surface.top + 71.0f;
         if (this.menu == 6 && this.tape) {
             this.deck.help(x, top, width);
             return;
@@ -1372,7 +1379,7 @@ final class Panel extends Pen {
     }
 
     void choose(int pointer, float x, float y) {
-        if (!this.surface.contains(x, y) || (x > this.surface.right - 60.0f && y < this.surface.top + 68.0f)) {
+        if (!this.surface.contains(x, y) || (x > this.surface.right - 66.0f && y < this.surface.top + 68.0f)) {
             close();
             return;
         }
