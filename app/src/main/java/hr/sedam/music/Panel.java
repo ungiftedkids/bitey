@@ -785,23 +785,20 @@ final class Panel extends Pen {
         }
     }
 
-    /** The Sound menu: four families in four columns, the new instruments marked. */
+    /** The Sound menu: four families in four columns, each name over the left edge of its keys. */
     void sounds(float x, float top, float width) {
         float cellW = (this.surface.width() - 39.0f) / 4.0f;
         for (int f = 0; f < 4; f++) {
             float cx = this.surface.left + 23.0f + f * cellW;
-            left(Music.FAMILY[f], cx + 4.0f, top + 4.0f, 12.0f, DIM, this.heavy, cellW - 12.0f);
+            left(Music.FAMILY[f], cx + 1.0f, top + 4.0f, 12.0f, DIM, this.heavy, cellW - 12.0f);
             for (int k = Music.FAMILY_START[f]; k < Music.FAMILY_START[f + 1]; k++) {
                 int row = k - Music.FAMILY_START[f];
                 float y = top + 20.0f + row * 50.0f;
                 boolean on = k == this.song.patch;
                 small(100 + k, cx, y, cellW - 8.0f, 42.0f, Music.PATCH[k], on ? PINK : WHITE, on);
-                if (Music.NEW[k]) {
-                    text("NEW", cx + cellW - 30.0f, y + 9.0f + (on ? 1 : 0), 9.0f, 0xFFC8457A, this.heavy, 30.0f);
-                }
             }
         }
-        left("22 instruments, 10 new. Each with its own attack, body and air; none alike.", x, top + 330.0f, 15.0f, DIM, this.bold, width - 48.0f);
+        left("22 instruments, each with its own attack, body and air.", x, top + 330.0f, 15.0f, DIM, this.bold, width - 48.0f);
     }
 
     /** A key of the Keys effects: its name, and below it what a tap does. */
@@ -817,7 +814,7 @@ final class Panel extends Pen {
     void slide(int index, float y, String label, int percent) {
         float x0 = this.surface.left + 22.0f;
         float x1 = this.surface.right - 22.0f;
-        left(label, x0, y, 17.0f, INK, this.heavy, 96.0f);
+        left(label, x0 + 2.0f, y, 17.0f, INK, this.heavy, 92.0f);
         RectF r = this.rect[index + 150];
         r.set(x0 + 95.0f, y - 19.0f, x1 - 56.0f, y + 19.0f);
         float knobX = r.left + ((r.width() * percent) / 100.0f);
@@ -833,9 +830,9 @@ final class Panel extends Pen {
         float colW = (this.surface.width() - 44.0f) / 2.0f;
         float x0 = this.surface.left + 22.0f + column * (colW + 8.0f);
         float x1 = x0 + colW - 8.0f;
-        left(label, x0, y, 16.0f, INK, this.heavy, 70.0f);
+        left(label, x0 + 2.0f, y, 16.0f, INK, this.heavy, 62.0f);
         RectF r = this.rect[index + 150];
-        r.set(x0 + 72.0f, y - 19.0f, x1 - 62.0f, y + 19.0f);
+        r.set(x0 + 80.0f, y - 19.0f, x1 - 66.0f, y + 19.0f);
         float knobX = r.left + ((r.width() * percent) / 100.0f);
         line(r.left, y, r.right, y, 8.0f, 0xFFDFC5B7);
         line(r.left, y, knobX, y, 8.0f, LINE);
